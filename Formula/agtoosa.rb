@@ -7,14 +7,14 @@
 class Agtoosa < Formula
   desc "Spec-driven agentic AI framework generator for software development"
   homepage "https://github.com/sky2464/AgToosa"
-  url "https://github.com/sky2464/AgToosa.git", branch: "main"
+  url "https://github.com/sky2464/AgToosa/archive/refs/tags/v0.3.63.tar.gz"
+  sha256 "921b37c931ca79d92c031bdd2480f60f3ce4a6702f54af76504e8194f69a7c7c"
   license "MIT"
-  version "5.2.7"
 
   def install
-    bin.install "agtoosa.sh" => "agtoosa"
-    pkgshare.install "template"
-    pkgshare.install "lib"
+    libexec.install "agtoosa.sh" => "agtoosa"
+    libexec.install "template", "lib"
+    bin.write_exec_script libexec/"agtoosa"
   end
 
   def caveats
