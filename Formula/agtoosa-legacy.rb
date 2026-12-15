@@ -10,9 +10,9 @@ class AgtoosaLegacy < Formula
   license "MIT"
 
   def install
-    libexec.install "agtoosa.sh" => "agtoosa"
+    libexec.install "agtoosa.sh" => "agtoosa-legacy"
     libexec.install "template", "lib"
-    (bin/"agtoosa-legacy").write_exec_script libexec/"agtoosa"
+    bin.write_exec_script libexec/"agtoosa-legacy"
   end
 
   def caveats
