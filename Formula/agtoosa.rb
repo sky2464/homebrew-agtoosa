@@ -1,6 +1,5 @@
 # AgToosa: graph-native codebase map and spec-driven workflow for AI coding agents.
 # Source: https://github.com/sky2464/Agtoosa (formerly Agtoosa2).
-# The original Bash generator is available as `agtoosa-legacy`.
 
 class Agtoosa < Formula
   include Language::Python::Virtualenv
@@ -15,15 +14,6 @@ class Agtoosa < Formula
 
   def install
     virtualenv_install_with_resources
-  end
-
-  def caveats
-    <<~EOS
-      AgToosa 1.0 is the Python product (formerly Agtoosa2). If you used the
-      original Bash generator (v0.3.x), install it next to this one with:
-        brew install sky2464/agtoosa/agtoosa-legacy
-      and run it as `agtoosa-legacy`.
-    EOS
   end
 
   test do
